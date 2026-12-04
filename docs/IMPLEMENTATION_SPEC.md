@@ -1,13 +1,15 @@
 # Brilina Forge AI — Repository Implementation Specification
 
+> **Architecture reconciliation notice (2026-12-04):** This specification contains historical stage notes and superseded Vercel/Cloudflare/Neon assumptions. The approved target architecture is defined in [PRODUCT_MASTER_PLAN.md](PRODUCT_MASTER_PLAN.md) and [DEPLOYMENT_ARCHITECTURE.md](DEPLOYMENT_ARCHITECTURE.md). The current evidence-based state is in [REPOSITORY_AUDIT.md](REPOSITORY_AUDIT.md), and the active sequence is [IMPLEMENTATION_BACKLOG.md](IMPLEMENTATION_BACKLOG.md). When this file conflicts with those documents, the master plan and deployment architecture take precedence. Do not treat historical status statements as current proof.
+
 **Repository:** `blinkzdlfx-cell/Brilina-Forge-Ai`  
 **Application branch:** `main`  
-**Current production runtime:** Vercel (Next.js 16, React 19, AI SDK); the Cloudflare Worker remains a retained fallback and Cloudflare Workers AI is called over HTTPS  
+**Historical runtime described by earlier source documentation:** Vercel (Next.js 16, React 19, AI SDK). **Approved target:** Cloudflare application hosting and Supabase Edge Functions backend; migration pending.  
 **Last reconciled against main:** `d9763d0c84b02984fab6006045b7815b46369404` (2026-10-27)  
 **Status:** Product/stage requirements, not a live implementation tracker. Verify each stage against current source, automated tests, live migration state, and acceptance evidence.  
 **Execution rule:** Four substantial sequential batches. Complete implementation and comprehensive verification for each batch before progressing. No production deployment or live migration without separate explicit approval. The user explicitly approved the GitHub coding plugin source integration on 2026-10-29; its additive migration remains unapplied until separately approved.
 
-This document retains product requirements and acceptance criteria. **Runtime/hosting authority is `docs/NEXT_PHASE_PLAN.md`**: Vercel is the primary production application runtime, the existing Cloudflare Worker remains a fallback, and Cloudflare Workers AI continues to be called over HTTPS where configured. Preserve existing working code and do not duplicate already-implemented functionality.
+This document retains historical product requirements and acceptance criteria. **Current architecture authority is `docs/DEPLOYMENT_ARCHITECTURE.md`** and the product requirements authority is `docs/PRODUCT_MASTER_PLAN.md`. The earlier Vercel-primary runtime statement below is superseded. Preserve existing working code and do not duplicate already-implemented functionality.
 
 ## Status and verification rules
 

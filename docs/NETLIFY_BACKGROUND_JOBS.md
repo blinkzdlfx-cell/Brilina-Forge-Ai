@@ -1,4 +1,6 @@
-# Netlify background jobs
+# Netlify background jobs — Legacy implementation
+
+> **Superseded target:** This document describes the existing Netlify Background Function implementation only. Netlify is not part of the approved target architecture. The target is bounded, durable background execution coordinated through Supabase Edge Functions and persisted in Supabase. Do not provision or extend Netlify for new work. Replace this implementation only after the new execution path passes its acceptance gates. See [DEPLOYMENT_ARCHITECTURE.md](DEPLOYMENT_ARCHITECTURE.md) and [IMPLEMENTATION_BACKLOG.md](IMPLEMENTATION_BACKLOG.md).
 
 Brilina Forge keeps normal chat on the existing Vercel request/stream path. Background mode is an explicit composer option and stores job state and progress events in Supabase. Netlify Background Functions do not stream a response to the browser; the browser polls the authenticated job endpoint and can recover after refresh.
 
