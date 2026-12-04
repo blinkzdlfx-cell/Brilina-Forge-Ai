@@ -1,6 +1,6 @@
 # Authentication and email delivery setup
 
-> **Status note (2026-12-04):** This guide contains historical setup steps for the existing Supabase Auth integration. The approved target keeps Supabase Auth but moves backend API responsibilities toward Supabase Edge Functions. Do not assume the older Cloudflare/Vercel deployment instructions or SMTP provider setup are current. Verify live Auth settings before changing them. The current source enforces a 10-minute voice recording maximum; references below to 10 minutes are stale.
+> **Status note (2026-12-04):** This guide contains historical setup steps for the existing Supabase Auth integration. The approved target keeps Supabase Auth but moves backend API responsibilities toward Supabase Edge Functions. Do not assume the older Cloudflare/Vercel deployment instructions or SMTP provider setup are current. Verify live Auth settings before changing them. The current source enforces a 10-minute voice recording maximum. Confirm the live deployment behavior before treating that source-level limit as runtime-verified.
 
 
 > **Provider status note (2026-10-24):** This guide's SMTP checklist currently describes the existing/documented Brevo setup. Resend is the intended replacement direction, but do not treat that migration as complete until the selected Supabase Auth email-delivery arrangement, secrets/settings, templates, and live password-reset/verification tests are verified. Keep provider credentials out of the repository.
