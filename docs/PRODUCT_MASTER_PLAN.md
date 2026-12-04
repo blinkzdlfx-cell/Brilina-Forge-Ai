@@ -40,7 +40,7 @@ Before commercial distribution, review dependency, model, UI asset and repositor
 
 ### Data and identity
 - **Supabase PostgreSQL:** profiles, preferences, conversations, messages, model/provider configuration, usage, task graphs, task states, events, checkpoints and verification results.
-- **Supabase Auth:** registration/invitation policy, login, email verification, password recovery, session management and authorization.
+- **Supabase Auth:** identity, login, email verification, password recovery, session management and authorization. For the initial invite-only product, public sign-up remains disabled and the owner provisions accounts. Ordinary user sign-in must not require authenticator-app/TOTP MFA; preserve stronger AAL2 checks for owner/admin operations where configured.
 - **Supabase Storage:** private user-owned files and generated artifacts, with short-lived access and ownership validation.
 - Enforce RLS and server-side authorization. Never expose service-role keys or provider secrets.
 
