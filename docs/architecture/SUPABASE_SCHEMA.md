@@ -1,5 +1,7 @@
 # Supabase schema and security setup
 
+> **Historical initial-schema guide:** This document describes the first schema migration only. The repository now contains 11 migration files. The connected live project's migration history could not be read during the 2026-12-04 audit, so do not treat this as a complete current schema inventory or reapply these instructions. See [REPOSITORY_AUDIT.md](../REPOSITORY_AUDIT.md) and [IMPLEMENTATION_BACKLOG.md](../IMPLEMENTATION_BACKLOG.md) before any schema work.
+
 This document describes the initial, empty Supabase project for Brilina Forge AI. It does not mean a remote project has been configured or migrated.
 
 ## Migration
