@@ -1,5 +1,7 @@
 # Authentication and email delivery setup
 
+> **Status note (2026-12-04):** This guide contains historical setup steps for the existing Supabase Auth integration. The approved target keeps Supabase Auth but moves backend API responsibilities toward Supabase Edge Functions. Do not assume the older Cloudflare/Vercel deployment instructions or SMTP provider setup are current. Verify live Auth settings before changing them. The current source enforces a 10-minute voice recording maximum; references below to 10 minutes are stale.
+
 
 > **Provider status note (2026-10-24):** This guide's SMTP checklist currently describes the existing/documented Brevo setup. Resend is the intended replacement direction, but do not treat that migration as complete until the selected Supabase Auth email-delivery arrangement, secrets/settings, templates, and live password-reset/verification tests are verified. Keep provider credentials out of the repository.
 
@@ -43,6 +45,6 @@ DNS records, SMTP settings, owner creation, Auth settings and live Supabase migr
 
 ## Voice recording sessions
 
-Voice transcription requires a verified, non-disabled user. The browser requests a server-created recording session before starting the microphone. The server stores the session start time and accepts a stop/finalize request only while the session is within the 15-minute maximum. The browser automatically stops and transcribes at the limit, inserting the transcript into the composer without sending it. No timer/countdown is rendered in the UI.
+Voice transcription requires a verified, non-disabled user. The browser requests a server-created recording session before starting the microphone. The server stores the session start time and accepts a stop/finalize request only while the session is within the 10-minute maximum. The browser automatically stops and transcribes at the limit, inserting the transcript into the composer without sending it. No timer/countdown is rendered in the UI.
 
 The transcription endpoint requires the user's session and a stopped, unexpired recording session. Session attempts are bounded so failed audio can be retried once. The audio upload remains in-memory only; this does not add durable audio storage. A client timer is used only to trigger automatic stop, not as the server's authorization control.
